@@ -1,0 +1,73 @@
+FMT SCREENSHOT EDITOR — LEES DIT EERST
+
+Maak een deelbaar beeld van een afbeelding of citaat: kies formaat en kleur,
+voeg een onderschrift toe en bewaar een PNG in je eigen stijl.
+
+Ik maakte dit met AI omdat ik het zelf nodig heb. Gebruik het zoals het is,
+of neem het als vertrekpunt voor je eigen versie.
+
+SNEL BEGINNEN
+
+1. Pak de hele ZIP uit in een vaste eigen map.
+2. Open index.html in Chrome of Edge. Voor de basis hoef je niets te installeren.
+3. Kies Laad afbeelding, schrijf een onderschrift en kies Bewaar PNG.
+4. Open de PNG uit Downloads of uit de map die je browser vraagt.
+
+Afbeeldingen laden, tekstkaarten maken en PNG downloaden werken lokaal, ook
+zonder internet. Er is geen account, upload of telemetrie.
+
+WAT KUN JE DOEN?
+
+- Laad PNG, JPG of WebP tot 25 MB, of plak een gekopieerde afbeelding.
+- Kies Citaat / slogan om een tekstkaart te maken, maximaal 500 tekens.
+- Kies vierkant, breed of staand, met een witte, zwarte of rode achtergrond.
+- Pas zoom en positie aan, schrijf een onderschrift en bewaar of kopieer je beeld.
+- Voeg bij Eigen stijl optioneel naam, logo en website toe en kies Bewaar stijl.
+  Leeg de velden en kies Geen logo om weer merkloos te exporteren.
+
+ZELF EEN SCREENSHOT MAKEN
+
+Voor de schermkiezer en een vaste plek voor je werkgeheugen gebruik je de starter.
+Daarvoor is Python 3.9 of nieuwer nodig: https://www.python.org/downloads/
+Er worden geen extra Python-pakketten geïnstalleerd.
+
+Windows: dubbelklik Start Screenshot.bat.
+Mac: open een terminal in de uitgepakte map en voer sh "Start Screenshot.command" uit.
+Linux: voer in die map sh "Start Screenshot.sh" uit.
+
+Open http://127.0.0.1:48763 in Chrome of Edge als dat niet vanzelf gebeurt.
+Houd het terminalvenster open tijdens gebruik; sluit het om te stoppen.
+De starter is alleen op je eigen computer bereikbaar.
+
+Kies Screenshot maken en bevestig het tabblad, venster of scherm dat je wilt
+delen. De editor neemt één beeld en stopt meteen, zonder geluid. macOS kan
+schermopnametoestemming vragen. Werkt de kiezer niet? Een bestaande screenshot
+laden blijft bruikbaar. De browserversie heeft geen systeemwijde sneltoets.
+
+WAAR BLIJFT JE WERK?
+
+Wacht vóór sluiten op Bewaard in deze browser. De laatste afbeelding, tekst en
+stijl worden in dit browserprofiel bewaard. Gebruik steeds dezelfde starter,
+map, browser en hetzelfde profiel. index.html en het lokale adres hebben
+verschillende werkgeheugens.
+
+Werkgeheugen is geen back-up. Browsergegevens wissen, privémodus of verplaatsen
+van de map kan je werk verwijderen. Bewaar belangrijke beelden daarom als PNG.
+Wis werkgeheugen verwijdert de bewaarde invoer en stijl, niet je gedownloade PNG's.
+
+ALS HET VASTLOOPT OF JE IETS WILT AANPASSEN
+
+Is poort 48763 bezet, sluit dan een eerder Screenshot-terminalvenster en start
+opnieuw. Bij geweigerde scherm- of klembordtoegang kun je Laad afbeelding en
+Bewaar PNG gebruiken. Lees de melding als de PNG-knop uitgeschakeld is.
+
+Maak voor eigen wijzigingen eerst een kopie. Lees AGENTS.md en README.md, vraag
+een AI-assistent één concrete wijziging en test daarna laden, bewerken, bewaren
+en heropenen. Geef een gewone chat zo nodig de complete ZIP en vraag een compleet
+aangepast project terug. Deel geen persoonlijke screenshots of wachtwoorden.
+
+Bron en problemen melden: https://github.com/erwinblom/screenshot-editor
+
+Code en documentatie: LICENSE. Voor de FMT-naam en iconen gelden de afzonderlijke
+merkvoorwaarden. Gebruik voor het verspreiden van een eigen versie een eigen
+naam en logo. De uitgebreide uitleg en platformgrenzen staan in README.md en docs/.

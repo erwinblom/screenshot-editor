@@ -8,6 +8,7 @@ LICENSE
 docs/MERKVOORWAARDEN.md
 docs/PUBLICATIESTATUS.md
 README.md
+lees-dit-eerst.txt
 docs/RECHTEN.md
 Resources/FMT-tool-icon.png
 Resources/FMT-tool-icon.svg

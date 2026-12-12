@@ -1,5 +1,7 @@
 # FMT Screenshot Editor
 
+Open na uitpakken eerst `lees-dit-eerst.txt` voor de korte startuitleg.
+
 **Van losse afbeelding naar een beeld om te delen: met onderschrift, in jouw formaat en jouw stijl.**
 
 ![Zo ziet Screenshot Editor eruit: je afbeelding, onderschrift en eigen stijl in één beeld](docs/screenshot-editor.png)
