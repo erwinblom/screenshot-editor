@@ -39,7 +39,7 @@ Open http://127.0.0.1:48763 in Chrome of Edge als dat niet vanzelf gebeurt.
 Houd het terminalvenster open tijdens gebruik; sluit het om te stoppen.
 De starter is alleen op je eigen computer bereikbaar.
 
-Kies Screenshot maken en bevestig het tabblad, venster of scherm dat je wilt
+Kies Maak screenshot en bevestig het tabblad, venster of scherm dat je wilt
 delen. De editor neemt één beeld en stopt meteen, zonder geluid. macOS kan
 schermopnametoestemming vragen. Werkt de kiezer niet? Een bestaande screenshot
 laden blijft bruikbaar. De browserversie heeft geen systeemwijde sneltoets.
